@@ -5,31 +5,38 @@ export const experience = [
     range: "Apr 2026 — Present",
     themes: [
       {
-        label: "Deployment & Reliability Automation",
+        label: "Production Release Engineering",
         bullets: [
-          "Supported production and standby deployments across U.S. and Canada environments using internal shell-script-based blue-green release workflows.",
-          "Debugged release failures involving ECR authentication, Docker multi-arch manifests, ASG standby scale-up, release-comment automation, tag parsing, and environment-specific config paths.",
-          "Created and hardened deployment SOPs, service mapping references, release-comment tooling, standby scale-up workflows, and operational runbooks to reduce release risk and tribal knowledge.",
+          "Built a blue-green release orchestrator for multiple services across the U.S. and Canada. It checks ticket scope, target environments, and expected versions before deployment.",
+          "Automated standby scale-up and service health checks before switching traffic. Added post-release monitoring and a traffic rollback command used during a production incident.",
+          "Automated standby scale-down based on release risk, keeping the previous environment available longer for higher-risk changes.",
         ],
       },
       {
-        label: "uniuni.com & Web Tracking Infrastructure",
+        label: "Jira Service Management & Change Control",
         bullets: [
-          "Reviewed the infrastructure separation of public shipment tracking traffic from the WordPress-based uniuni.com site toward a dedicated tracking.uniuni.com platform.",
-          "Validated EKS, ALB, CloudFront, Route 53, IAM, CloudWatch, Terraform/Terragrunt, DNS, ACM certificate, and Next.js static-routing risks before go-live.",
+          "Designed a shared service desk for deployments, environment changes, database requests, and access. Configured conditional forms, linked tickets, and automatic assignment.",
+          "Added a second human approval step during a production code freeze and restored the standard workflow afterward. Verified routing fixes with test requests.",
+        ],
+      },
+      {
+        label: "Shipment Tracking Migration",
+        bullets: [
+          "Planned and executed a phased cutover of public shipment tracking from WordPress. Switched routes without changing public DNS and observed no downtime during the cutover.",
+          "Separated CloudFront origins so the tracking application could ship independently of WordPress. Verified origin access controls and existing tracking URLs.",
         ],
       },
       {
         label: "Production Operations",
         bullets: [
-          "Investigated production infrastructure issues across EC2, Docker containers, RabbitMQ, DNS, SSL, ALB, CloudFront, EKS, IAM, SQS, and CloudWatch access patterns.",
-          "Coordinated deployment readiness and infrastructure handoffs across DevOps, application teams, vendors, and business stakeholders.",
+          "Diagnosed failed deployments involving container images, registry authentication, and AWS Auto Scaling. Turned recurring recovery steps into runbooks for engineers on call.",
+          "Reviewed Terraform and Terragrunt changes for Amazon EKS, load balancing, and networking. Coordinated release readiness with application teams and infrastructure partners.",
         ],
       },
       {
         label: "AI-Augmented Engineering",
         bullets: [
-          "Use Claude Code, Codex, and Gemini as practical engineering tools for planning, debugging, code review, documentation, and rapid prototyping.",
+          "Built reusable workflows for AI agents to prepare releases from tickets and assist with troubleshooting. Used dry runs and explicit operator confirmation before production changes.",
         ],
       },
     ],
@@ -70,14 +77,14 @@ export const experience = [
     ],
   },
   {
-    role: "Senior Software Engineer",
+    role: "Senior Software Developer",
     company: "Orium / Myplanet",
     range: "2021 — 2025",
     bullets: [
-      "Designed and shipped a dedicated inventory microservice (Kafka → CommerceTools) replacing a brittle Cloud Function chain — eliminated inventory mismatches with 0 incidents on Black Friday.",
+      "Designed and built a dedicated inventory service for Harry Rosen to replace a chain of cloud functions that struggled with peak traffic. The service synchronized stock updates from Kafka to commercetools.",
       "Built order-event orchestration middleware on Kafka that sequences updates to CommerceTools, resolving concurrent update conflicts and eliminating Narvar email mismatches.",
       "Led production integration of Bold Commerce headless checkout (beta API) with modular adapters and fault-tolerant fallbacks — launched with zero downtime.",
-      "Led migration from IBM Cloud to GCP: rewrote serverless functions, migrated services to GKE, and introduced CI/CD (GitHub Actions / Cloud Build), cutting deployment-related incidents by ~50%.",
+      "Led the migration from IBM Cloud to Google Cloud, rewriting serverless functions, moving services to GKE, and introducing CI/CD with GitHub Actions and Cloud Build.",
       "Improved backend reliability by adding short-term caching and refactoring grouped MongoDB updates, solving Kafka offset lag and Cloud Function timeouts during peak load.",
       "Resolved data-sync race conditions for a Jesta → Kafka connector by introducing staggered query intervals and a next-day reconciliation job.",
     ],

@@ -1,9 +1,11 @@
 import { motion } from "framer-motion";
 
 const skills = [
-  "AWS", "Terraform", "Amazon EKS", "Docker", "Amazon ECR",
+  "AWS", "Terraform", "Terragrunt", "Amazon EKS", "Docker", "Amazon ECR",
+  "Jira Service Management", "Release Engineering", "CI/CD", "Python", "Bash",
+  "Change Management", "Infrastructure Automation", "Incident Response",
   "TypeScript", "Node.js", "AWS Lambda", "Prisma", "Zod",
-  "CloudFront", "Route 53", "CloudWatch", "CI/CD", "Bash",
+  "CloudFront", "Route 53", "CloudWatch",
   "Kubernetes", "Kafka", "GCP", "React", "Claude Code", "Codex",
 ];
 
@@ -24,13 +26,13 @@ export const About = () => {
                <h2 className="text-3xl md:text-4xl font-display font-bold mb-6">About Me</h2>
                <div className="space-y-4 text-muted text-lg leading-relaxed">
                   <p>
-                    I'm a staff software engineer and platform engineer who builds systems that move real things — packages, payments, carrier integrations — across borders and at scale. My work spans backend platforms, release workflows, cloud infrastructure, and production reliability.
+                    My path into platform engineering started with backend systems. At <span className="text-accent font-medium">Orium</span>, I built a Kafka-based inventory service for Harry Rosen. At <span className="text-accent font-medium">UniUni</span>, I built APIs for merchants to ship across borders and manage their own webhooks.
                   </p>
                   <p>
-                    At <span className="text-accent font-medium">UniUni</span>, I work across URP backend engineering and platform reliability: serverless AWS Lambda services, cross-border shipping automation, merchant webhooks, campaign systems, blue-green releases, Terraform/Terragrunt infrastructure review, and uniuni.com web tracking separation. Before that, I built inventory orchestration and event-driven systems for high-traffic e-commerce at <span className="text-accent font-medium">Orium</span>.
+                    Today I work on how those services reach production. I designed a service desk in Jira Service Management and built release tooling that checks what was approved against what’s about to deploy. Engineers approve the change; the tooling handles the repetitive checks.
                   </p>
                   <p>
-                    My strongest work sits where application architecture meets operations: designing reliable APIs, debugging cross-service failures, hardening deployment workflows, and turning fragile manual processes into repeatable engineering systems.
+                    One decision I care about is how long to keep the previous version ready. I tied that window to release risk so teams have more time to roll back complex changes without keeping spare capacity running as long for routine ones.
                   </p>
                </div>
             </motion.div>
@@ -44,8 +46,8 @@ export const About = () => {
                className="md:w-1/3 flex flex-col justify-center gap-6"
             >
                 <div className="p-6 bg-surface rounded-2xl border border-border/50 shadow-sm hover:border-accent/30 transition-colors">
-                     <div className="text-4xl font-bold text-accent mb-1">7+</div>
-                     <div className="text-sm text-muted font-medium uppercase tracking-wider">Years in Production Systems</div>
+                     <div className="text-4xl font-bold text-accent mb-1">Since 2019</div>
+                     <div className="text-sm text-muted font-medium uppercase tracking-wider">Building production software</div>
                  </div>
                  <div className="p-6 bg-surface rounded-2xl border border-border/50 shadow-sm hover:border-accent/30 transition-colors">
                      <div className="text-4xl font-bold text-accent mb-1">2</div>
@@ -60,7 +62,7 @@ export const About = () => {
 
          {/* Skills */}
          <div className="mt-20">
-            <h3 className="text-sm font-semibold text-muted uppercase tracking-wider mb-6">Core Technologies</h3>
+            <h3 className="text-sm font-semibold text-muted uppercase tracking-wider mb-6">Technologies &amp; Practices</h3>
             <div className="flex flex-wrap gap-3">
                {skills.map((skill, index) => (
                   <motion.span

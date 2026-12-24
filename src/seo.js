@@ -23,6 +23,8 @@ export const structuredData = {
         "Node.js",
         "Platform Engineering",
         "Release Engineering",
+        "Jira Service Management",
+        "Blue-Green Deployments",
         "Logistics Platforms",
       ],
       worksFor: {

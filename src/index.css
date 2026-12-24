@@ -53,7 +53,7 @@
 @layer components {
   /* Tighter Spacing Utility */
   .section-padding {
-    @apply py-16 md:py-20;
+    @apply py-16 md:py-20 scroll-mt-12 md:scroll-mt-8;
   }
   
   .btn {

@@ -71,7 +71,7 @@ export const Projects = () => {
         <div className="flex flex-col md:flex-row justify-between items-end mb-12">
            <div className="max-w-2xl">
               <h2 className="text-3xl md:text-4xl font-display font-bold mb-4">Featured Projects</h2>
-              <p className="text-muted text-lg">Production systems I've built and owned — backend, platform, and infrastructure.</p>
+              <p className="text-muted text-lg">Selected work in release automation, cloud infrastructure, and commerce.</p>
            </div>
            
            <a href="https://github.com/XiaoyongXu" target="_blank" rel="noopener noreferrer" className="hidden md:inline-flex items-center gap-2 text-accent font-medium hover:text-accent/80 transition-colors mt-4 md:mt-0 group">

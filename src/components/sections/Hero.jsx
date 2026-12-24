@@ -73,14 +73,12 @@ export const Hero = () => {
           transition={{ duration: 0.8, delay: 0.4, ease: "easeOut" }}
           className="text-lg md:text-xl text-muted max-w-2xl mx-auto mb-10 leading-relaxed font-light"
         >
-          I build backend platforms, release systems, and cloud infrastructure for high-volume
-          logistics — spanning serverless services, cross-border shipping, deployment automation,
-          and production reliability. Currently at{" "}
+          I build logistics software and the tools engineers use to ship it. At{" "}
           <span className="text-text font-medium relative inline-block">
              UniUni
              <span className="absolute bottom-0 left-0 w-full h-[2px] bg-accent/50 rounded-full"></span>
           </span>
-          , working across URP backend systems, blue-green releases, and uniuni.com web tracking infrastructure.
+          , I designed a blue-green release system that checks approved changes, switches traffic, and lets teams roll back deployments across the U.S. and Canada.
         </motion.p>
 
         <motion.div
